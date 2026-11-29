@@ -7,7 +7,7 @@ from selenium.webdriver.firefox.options import Options
 from selenium.webdriver.firefox.service import Service
 
 # ── CONFIGURATION ──────────────────────────────────────
-BOT_TOKEN = "8722223805:AAHGjmDfldJy7lWBSvXoh2JsdGnomWqHMEA"
+BOT_TOKEN = "8722223805:AAGglwjoCygnR0YlJW8jFVXEJasFmOe37D0"
 OWNER_ID = 8694597573
 ADMIN_USERNAME = "@arhacker99"
 DB_FILE = "ar_bot.db"
